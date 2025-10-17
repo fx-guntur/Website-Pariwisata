@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tentang — Explore Nusantara</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <h1>Explore Nusantara</h1>
+            <button id="menu-toggle">☰</button>
+        </div>
+        <nav id="navbar">
+            <div id="menu">
+                <a href="index.html">Beranda</a>
+                <a href="destinasi.html">Destinasi</a>
+                <a href="tentang.html">Tentang</a>
+            </div>
+        </nav>
+    </header>
+
+    <div id="jumbotron">
+        <div class="jumbotron-text">Keindahan Alam & Budaya Nusantara</div>
+    </div>
+
+    <main id="tentang">
+        <section id="deskripsi">
+            <h2>Mengapa Wisata Indonesia Istimewa?</h2>
+            <p>
+                Indonesia dikenal sebagai negara kepulauan dengan keindahan alam yang menakjubkan, budaya yang beragam,
+                serta keramahan masyarakatnya. Dari pantai tropis hingga pegunungan hijau, setiap daerah memiliki pesona
+                unik yang siap dieksplorasi.
+            </p>
+        </section>
+
+        <section id="kartu-wisata">
+            <div class="card">
+                <img src="images/bali.jpeg" alt="Pantai Bali">
+                <div class="card-body">
+                    <p>Keindahan Pantai Bali dengan pasir putih dan ombaknya yang mempesona.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/borobudur.jpg" alt="Candi Borobudur">
+                <div class="card-body">
+                    <p>Candi Borobudur — warisan dunia yang menyimpan nilai sejarah dan spiritual.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/raja-ampat.jpg" alt="Raja Ampat">
+                <div class="card-body">
+                    <p>Raja Ampat — surga bawah laut yang menjadi destinasi favorit penyelam dunia.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/bromo.jpg" alt="Gunung Bromo">
+                <div class="card-body">
+                    <p>Gunung Bromo — keindahan alam yang memukau di tengah kabut dan lautan pasir.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <small>© 2025 Explore Nusantara</small>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById("menu-toggle");
+        const menu = document.getElementById("menu");
+        toggle.addEventListener("click", () => {
+            menu.classList.toggle("show");
+        });
+    </script>
+</body>
+
+</html>
